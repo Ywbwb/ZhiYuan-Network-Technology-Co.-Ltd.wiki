@@ -35,3 +35,5 @@ void (^myBlock)(void) = ^{
 a = 2;  
 `
 这时候会打印出"a is 0",当a用__block修饰后打印出2
+### 3DTouch
+使用3DTouch调用系统的分享功能时，不需要手动调用UIActivityViewController然后弹出模态视图来实现，当app上线后系统自己会实现这一步
